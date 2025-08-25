@@ -1,0 +1,14 @@
+#main input{
+
+    display: block;
+    margin-bottom: 10px;
+}
+
+#main textarea{
+    display: block;
+    margin-bottom: 10px;
+}
+#hr{
+    border-top: 1px solid gray;
+    padding:5px;
+}
